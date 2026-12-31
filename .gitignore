@@ -1,8 +1,10 @@
 *.set
 *.fdt
 derivatives/
-*.asv__pycache__/
+*.asv
+__pycache__/
 *.pyc
 revision/sim/cache/
+revision/sim_detect/cache/
 revision/tmp_*.csv
 revision/A_workspace.mat

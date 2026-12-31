@@ -1,0 +1,13 @@
+sub-002 trials 33 33 | saved check: PLV 0.02597 ImC -0.00356 dwPLI nan
+     first 5 x first 6 channels   PLV 0.02179 ImC -0.00265 dwPLI -0.01393, undefined pairs 0
+     real ROI                     PLV -0.01720 ImC 0.05046 dwPLI 0.00160, undefined pairs 0
+sub-006 trials 29 29 | saved check: PLV -0.01160 ImC 0.01087 dwPLI nan
+     first 5 x first 6 channels   PLV -0.01240 ImC 0.00971 dwPLI 0.00994, undefined pairs 0
+     real ROI                     PLV -0.01211 ImC 0.04762 dwPLI 0.04226, undefined pairs 0
+sub-012 trials 25 25 | saved check: PLV -0.00049 ImC 0.01022 dwPLI nan
+     first 5 x first 6 channels   PLV 0.00700 ImC 0.00803 dwPLI 0.07658, undefined pairs 0
+     real ROI                     PLV 0.06930 ImC -0.00744 dwPLI 0.07256, undefined pairs 0
+sub-017 trials 24 24 | saved check: PLV 0.03430 ImC -0.00772 dwPLI nan
+     first 5 x first 6 channels   PLV 0.03271 ImC -0.00836 dwPLI 0.12388, undefined pairs 0
+     real ROI                     PLV 0.01469 ImC -0.00275 dwPLI 0.03336, undefined pairs 0
+first six channels: ['FP1', 'FPZ', 'FP2', 'AF7', 'AF3', 'AFZ']

@@ -205,6 +205,54 @@ visibility):**
   the continuous signal), so this sensitivity check is more exposed to edge
   effects than the primary pipeline.
 
+## v1.5.0 - channel correction and different-trial injection
+
+**Correction.** Several revision analyses released in v1.3.0 and v1.4.0 used the
+wrong channels: the first channels of the montage instead of the region of
+interest. The affected files are listed in `revision/SUPERSEDED.md` and are kept
+only so that the correction can be followed. The main battery and the injection
+analysis are not affected.
+
+`revision/channel_fix/` repeats these analyses on the correct channels:
+
+```
+python revision/channel_fix/cf1_global_null.py       % joint null for the number of cells with a surviving pair
+cf2_rerun                                            % MATLAB, resumable: trial equalisation, wavelet cycles, FieldTrip cross-check
+python revision/channel_fix/cf3_summary.py           % summary of cf2
+python revision/channel_fix/cf4_rebuild_battery.py   % original against repeated preprocessing, 48 cells
+```
+
+The intermediate files of the original run were no longer available, so cf2 uses
+a repeated preprocessing of the raw data. It has the same 22 participants and the
+same trial counts, but it is not identical to the original run: over the 48 cells
+d_z changed by a median of 0.040 and by at most 0.309
+(`revision/channel_fix/results/cf4_rebuild_battery.md`). How the data were rebuilt
+is described in `revision/sim_detect/rebuild/REBUILD_PLAN.md`.
+
+`revision/sim_detect/` measures how strong a source coupling the pipeline could
+have detected when the two conditions contain different trials, as real conditions
+do, against the same-trial design of `revision/sim/`:
+
+```
+sim_detect_stage1('check')     % MATLAB: self-tests
+sim_detect_stage1('run')       % MATLAB: 22 participants x 200 repetitions, about 5.5 h, resumable
+sim_detect_stage1_report       % detection rates and the coupling at 80% detection
+python manuscript/make_fig6.py % Figure 6
+```
+
+For dwPLI with the average reference, 80% detection is reached at kappa = 0.277
+with the same trials and at 0.330 with different trials
+(`revision/sim_detect/results/stage1_kappa80.csv`). `PILOT_LOG.md` records the
+rules fixed before the run; its planned Stage 2 was not run.
+
+The MATLAB scripts read their paths from `config.m` and
+`revision/sim/sim_inject_config.m` (lines marked EDIT), and `r0_restore_raw.py`,
+`r1_preprocess.m` and `r2_compare.py` contain local paths of their own. The
+injection code also needs the utilities of
+[frontoparietal-gamma-PLV-dwPLI-pilot](https://github.com/ahfeizi/frontoparietal-gamma-PLV-dwPLI-pilot)
+v1.3.0. The forward model and CSD operator are not included; run the scripts in
+`revision/sim/` first to create them.
+
 ## v1.4.0 - sample-size sensitivity analysis
 
 Adds `revision/brm_sensitivity_power.py` and its outputs

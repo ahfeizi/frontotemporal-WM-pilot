@@ -1,0 +1,13 @@
+attempt1-original max|diff| {'plv': 0.00121, 'dwpli': 0.00137, 'fm_power': 0.02566} rms {'plv': 0.00103, 'dwpli': 0.0008, 'fm_power': 0.01666}
+attempt2-original max|diff| {'plv': 0.00132, 'dwpli': 0.00136, 'fm_power': 0.03435} rms {'plv': 0.00083, 'dwpli': 0.00073, 'fm_power': 0.02169}
+attempt2-attempt1 max|diff| {'plv': 0.00155, 'dwpli': 0.00137, 'fm_power': 0.01368} rms {'plv': 0.00104, 'dwpli': 0.00087, 'fm_power': 0.0101}
+theta high-low plv orig -0.00481 a1 -0.00482 a2 -0.00371 | group SD 0.02277
+theta high-low dwpli orig -0.01714 a1 -0.01601 a2 -0.01661 | group SD 0.03305
+d001 ftc_double_sub001 51 kept; artefact probs closest below 0.8: [0.774 0.75  0.707]
+d001 ftc 50 kept; artefact probs closest below 0.8: [0.748 0.682 0.663]
+d002 ftc_double_sub001 57 kept; artefact probs closest below 0.8: [0.796 0.768 0.768]
+d002 ftc 57 kept; artefact probs closest below 0.8: [0.793 0.772 0.762]
+d003 ftc_double_sub001 55 kept; artefact probs closest below 0.8: [0.793 0.779 0.676]
+d003 ftc 55 kept; artefact probs closest below 0.8: [0.795 0.779 0.669]
+d004 ftc_double_sub001 56 kept; artefact probs closest below 0.8: [0.741 0.531 0.429]
+d004 ftc 56 kept; artefact probs closest below 0.8: [0.739 0.56  0.428]

@@ -1,0 +1,12 @@
+# Dataset 2 sensitivity analyses on the correct channels (cf3_summary.py)
+- all-trial d_z against the original battery, 48 cells: largest difference 0.309 (beta_low dwPLI hilbert csd), correlation 0.885
+- equalised, all 48 cells: median d_z -0.548 to 0.464, median BF01 0.32 to 4.42; interval excludes the all-trial value in 6
+- equalised, theta, low beta, high beta (36 cells): median d_z -0.548 to 0.464, median BF01 0.32 to 4.42; interval excludes the all-trial value in 4
+- theta dwPLI, Hilbert, average: all trials 0.230, equalised 0.216 [0.093, 0.350], BF01 2.84
+- theta PLV, Hilbert, average: all trials 0.411, equalised 0.382 [0.281, 0.472], BF01 1.15
+- theta ImC, Hilbert, average: all trials 0.221, equalised 0.220 [0.139, 0.299], BF01 2.79
+- wavelet cycles 4/5/7, 36 rows: d_z -0.105 to 0.503; exact p < .05 in 4; largest d_z range over cycles 0.268 (theta dwPLI average); BF01 0.47 to 4.36
+- cross-check ImC (ft_connectivity_corr): largest absolute difference 1.39e-16, 60 values
+- cross-check PLV (direct phase difference): largest absolute difference 1.11e-16, 60 values
+- cross-check PLV_pooled (samples and trials pooled): largest absolute difference 0.186, 60 values
+- cross-check dwPLI (ft_connectivity_wpli): largest absolute difference 2.08e-17, 60 values

@@ -1,0 +1,13 @@
+design,reference,measure,kappa80,lo95,hi95,boot_share_not_reached,fp_rate,fp_lo,fp_hi,max_rate
+A_same_trials,average,PLV,0.4000,0.3883,0.4245,0.0000,0.0600,0.0347,0.1019,1.0000
+A_same_trials,average,dwPLI,0.2768,0.2706,0.2830,0.0000,0.0550,0.0310,0.0958,1.0000
+A_same_trials,average,ImC,0.6382,0.6042,0.6714,0.0000,0.0450,0.0239,0.0833,0.8850
+A_same_trials,csd,PLV,0.2562,0.2480,0.2620,0.0000,0.0350,0.0171,0.0705,1.0000
+A_same_trials,csd,dwPLI,0.1880,0.1834,0.1932,0.0000,0.0300,0.0138,0.0639,1.0000
+A_same_trials,csd,ImC,0.1790,0.1719,0.1865,0.0000,0.0350,0.0171,0.0705,1.0000
+B_different_trials,average,PLV,0.4736,0.4622,0.4848,0.0000,0.0400,0.0204,0.0769,1.0000
+B_different_trials,average,dwPLI,0.3300,0.3077,0.3448,0.0000,0.0350,0.0171,0.0705,1.0000
+B_different_trials,average,ImC,not reached,not reached,not reached,1.0000,0.0450,0.0239,0.0833,0.4350
+B_different_trials,csd,PLV,0.2686,0.2624,0.2741,0.0000,0.0300,0.0138,0.0639,1.0000
+B_different_trials,csd,dwPLI,0.1979,0.1913,0.2167,0.0000,0.0400,0.0204,0.0769,1.0000
+B_different_trials,csd,ImC,0.2429,0.2255,0.2556,0.0000,0.0550,0.0310,0.0958,1.0000

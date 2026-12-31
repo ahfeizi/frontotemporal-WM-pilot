@@ -1,0 +1,11 @@
+columns ['subject', 'load', 'band', 'dwpli', 'plv', 'fm_power', 'ntrials']
+manifest rows old/new 85 85 keys equal True {} (rows that differ)
+clean.set 85 min MB 35.4 total GiB 3.78 done lines 85 trials.mat 85
+participants 22 22 same True NaN new 0
+min trials per cell {'ntrials': 9}
+theta plv       OLD mean +0.00950 dz +0.417 t +1.958 p 0.0637 | NEW mean +0.00945 dz +0.411 t +1.927 p 0.0676 | r 0.9964, SD of change/SD old 0.085, sign flips 1
+beta  plv       OLD mean -0.00007 dz -0.004 t -0.019 p 0.9854 | NEW mean +0.00004 dz +0.002 t +0.011 p 0.9910 | r 0.9953, SD of change/SD old 0.099, sign flips 2
+theta dwpli     OLD mean +0.00795 dz +0.241 t +1.129 p 0.2718 | NEW mean +0.00718 dz +0.230 t +1.081 p 0.2921 | r 0.9962, SD of change/SD old 0.102, sign flips 0
+beta  dwpli     OLD mean +0.00019 dz +0.017 t +0.080 p 0.9368 | NEW mean +0.00101 dz +0.087 t +0.408 p 0.6877 | r 0.9708, SD of change/SD old 0.245, sign flips 1
+theta fm_power  OLD mean +0.09383 dz +0.048 t +0.224 p 0.8248 | NEW mean +0.09358 dz +0.047 t +0.222 p 0.8263 | r 1.0000, SD of change/SD old 0.009, sign flips 0
+beta  fm_power  OLD mean -0.37339 dz -0.472 t -2.213 p 0.0381 | NEW mean -0.37427 dz -0.478 t -2.241 p 0.0360 | r 0.9990, SD of change/SD old 0.045, sign flips 0

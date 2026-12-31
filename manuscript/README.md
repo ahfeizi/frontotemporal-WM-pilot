@@ -8,6 +8,7 @@ They read released results files only and run no new inference beyond
 |---|---|
 | `make_main_figures.py` | Figures 1–4 (PDF and PNG) and `Figure3_source_values.csv` |
 | `make_figS1_prisma.py` | Supplementary Figure S1, the PRISMA-ScR flow diagram of the literature audit |
+| `make_fig6.py` | Figure 6 (PDF and TIFF), from `revision/sim_detect/results/stage1_curve.csv` |
 
 ## Running
 
